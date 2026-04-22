@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manutenção preventiva de ar-condicionado por assinatura em Araguaína/TO. Técnicos SENAI, a partir de R$ 49/mês, sem fidelidade.">
+  <title>Clima Garantido – Manutenção de Ar-Condicionado por Assinatura | Araguaína/TO</title>
+  
+  <!-- Google Fonts: Lexend (títulos) + Source Sans 3 (corpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS v4 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'display': ['Lexend', 'sans-serif'],
+            'body': ['Source Sans 3', 'sans-serif'],
+          },
+          colors: {
+            'primary': {
+              50: '#f0f7ff',
+              100: '#e0f2fe',
+              200: '#bae6fd',
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+              800: '#075985',
+              900: '#0c3d66',
+            },
+            'navy': {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+              500: '#64748b',
+              600: '#475569',
+              700: '#334155',
+              800: '#1e293b',
+              900: '#0f172a',
+            },
+            'success': {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              300: '#86efac',
+              400: '#4ade80',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#145231',
+            },
+          },
+          animation: {
+            'fade-up': 'fadeUp 0.7s ease-out',
+            'fade-in': 'fadeIn 0.6s ease-out',
+          },
+          keyframes: {
+            fadeUp: {
+              '0%': { opacity: '0', transform: 'translateY(28px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+          },
+        },
+      },
+    }
+  </script>
+  
+  <style>
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Lexend', sans-serif;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-navy-50 text-navy-900">
+
+  <!-- NAV: Sticky com blur (UI/UX Pro Max: Depth & Texture) -->
+  <nav class="sticky top-0 z-100 bg-white/95 backdrop-blur-xl border-b border-navy-100 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-display font-bold text-lg text-primary-700">
+        <div class="w-8 h-8 bg-primary-700 rounded-lg flex items-center justify-center">
+          <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M5.64 5.64l1.41 1.41M16.95 16.95l1.41 1.41M5.64 18.36l1.41-1.41M16.95 7.05l1.41-1.41M2 12h2M20 12h2"/>
+          </svg>
+        </div>
+        Clima Garantido
+      </a>
+      <button onclick="scrollToForm()" class="hidden sm:block bg-success-600 hover:bg-success-700 text-white px-6 py-2 rounded-full font-semibold text-sm transition-all duration-200 transform hover:scale-105 hover:shadow-lg">
+        Assinar Agora
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO: Design profissional com gradiente (UI/UX Pro Max + Conversion Design Review) -->
+  <section id="hero" class="bg-gradient-to-br from-navy-900 via-primary-800 to-primary-600 relative overflow-hidden py-12 md:py-24">
+    <div class="absolute inset-0 opacity-30">
+      <div class="absolute top-20 right-10 w-96 h-96 bg-success-400 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+      <div class="absolute -bottom-8 left-10 w-96 h-96 bg-primary-400 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+    </div>
+    
+    <div class="max-w-6xl mx-auto px-4 relative z-10">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+        <!-- Hero Content -->
+        <div class="md:col-span-6 animate-fade-up">
+          <div class="inline-flex items-center gap-2 bg-white/12 border border-white/25 text-blue-100 px-4 py-2 rounded-full text-xs font-semibold mb-4 backdrop-blur-sm hover:bg-white/15 transition-colors">
+            <span class="w-2 h-2 bg-success-300 rounded-full animate-pulse"></span>
+            Araguaína · Tocantins · Sem fidelidade
+          </div>
+          
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-4 leading-tight tracking-tight">
+            Manutenção de Ar-Condicionado por Assinatura – <span style="background: linear-gradient(90deg, #22c55e, #06b6d4, #22c55e); background-size: 200%; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">R$ 49/mês</span>
+          </h1>
+          
+          <p class="text-lg text-blue-100 mb-8 leading-relaxed max-w-lg font-light">
+            Sem surpresas no orçamento. Técnicos especializados do SENAI fazem a limpeza e revisão do seu aparelho a cada 60 dias, com prioridade em emergências.
+          </p>
+          
+          <div class="flex flex-wrap gap-3 mb-8">
+            <div class="flex items-center gap-2 bg-white/10 border border-white/20 text-blue-100 px-3 py-2 rounded-full text-xs font-medium">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Sem fidelidade
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 border border-white/20 text-blue-100 px-3 py-2 rounded-full text-xs font-medium">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Técnicos SENAI
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 border border-white/20 text-blue-100 px-3 py-2 rounded-full text-xs font-medium">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              1ª visita em 48h
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Form: Conversion Design Review - Trust Before Persuasion -->
+        <div class="md:col-span-6 animate-fade-up" style="animation-delay: 0.15s">
+          <div class="bg-white rounded-2xl shadow-2xl p-8">
+            <div class="text-center mb-6">
+              <span class="inline-block bg-success-100 text-success-700 px-3 py-1 rounded-full text-xs font-bold mb-2">Garanta sua assinatura</span>
+              <h3 class="text-xl font-display font-bold text-navy-900 mb-1">Receba contato em até 48h</h3>
+              <p class="text-sm text-navy-600">Preencha e nossa equipe entra em contato rapidamente</p>
+              
+              <!-- Trust Badges DENTRO do formulário (Conversion Design Review: Pilar 6) -->
+              <div class="flex flex-wrap gap-2 justify-center mt-4 pt-4 border-t border-navy-200 text-xs text-navy-600">
+                <div class="flex items-center gap-1">
+                  <svg class="w-3.5 h-3.5 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>+200 clientes</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <svg class="w-3.5 h-3.5 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>SENAI</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <svg class="w-3.5 h-3.5 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Garantia 7d</span>
+                </div>
+              </div>
+            </div>
+
+            <form onsubmit="handleSubmit(event)" class="space-y-4">
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-bold text-navy-600 uppercase mb-1">Nome</label>
+                  <input type="text" id="form-nome" placeholder="Seu nome" required class="w-full px-3 py-2 border border-navy-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all">
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-navy-600 uppercase mb-1">Telefone</label>
+                  <input type="tel" id="form-tel" placeholder="(63) 9 9999-9999" required class="w-full px-3 py-2 border border-navy-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-bold text-navy-600 uppercase mb-1">Tipo de cliente</label>
+                  <select id="form-tipo" required class="w-full px-3 py-2 border border-navy-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all appearance-none bg-white">
+                    <option value="">Selecione...</option>
+                    <option>Residencial</option>
+                    <option>Comercial</option>
+                    <option>Clínica/Consultório</option>
+                    <option>Escritório</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-navy-600 uppercase mb-1">Qtd. aparelhos</label>
+                  <select id="form-qtd" required class="w-full px-3 py-2 border border-navy-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all appearance-none bg-white">
+                    <option value="">Selecione...</option>
+                    <option>1 aparelho</option>
+                    <option>2 a 3 aparelhos</option>
+                    <option>4 ou mais</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" id="submitBtn" class="w-full bg-success-600 hover:bg-success-700 text-white font-bold py-3 rounded-lg transition-all duration-200 transform hover:scale-105 hover:shadow-lg flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2 15 22 11 13 2 9l20-7z"/></svg>
+                <span id="btnText">QUERO GARANTIR MEU CLIMA</span>
+              </button>
+
+              <!-- Feedback visual imediato (Conversion Design Review: Pilar 10) -->
+              <div id="successMsg" class="hidden bg-success-50 border border-success-300 text-success-700 px-4 py-3 rounded-lg text-sm text-center font-medium animate-fade-in">
+                <span class="inline-flex items-center gap-2">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                  Lead capturado! Abrindo WhatsApp em instantes...
+                </span>
+              </div>
+
+              <p class="text-xs text-navy-500 text-center flex items-center justify-center gap-1">
+                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                Dados seguros. Sem spam. Sem fidelidade.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF STRIP: Movido APÓS formulário (Conversion Design Review: Pilar 5 - Low Cognitive Load) -->
+  <div class="bg-navy-900 text-white py-6 md:py-8">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="reveal hover:scale-105 transition-transform">
+          <div class="text-3xl md:text-4xl font-display font-bold text-success-300 mb-2">200+</div>
+          <p class="text-sm text-blue-100 font-light">clientes em Araguaína</p>
+        </div>
+        <div class="reveal hover:scale-105 transition-transform" style="transition-delay: 0.1s">
+          <div class="text-3xl md:text-4xl font-display font-bold text-success-300 mb-2">SENAI</div>
+          <p class="text-sm text-blue-100 font-light">credenciado</p>
+        </div>
+        <div class="reveal hover:scale-105 transition-transform" style="transition-delay: 0.2s">
+          <div class="text-3xl md:text-4xl font-display font-bold text-success-300 mb-2">48h</div>
+          <p class="text-sm text-blue-100 font-light">primeira visita</p>
+        </div>
+        <div class="reveal hover:scale-105 transition-transform" style="transition-delay: 0.3s">
+          <div class="text-3xl md:text-4xl font-display font-bold text-success-300 mb-2">30%</div>
+          <p class="text-sm text-blue-100 font-light">economia em energia</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS: Condensado (Conversion Design Review: Pilar 5 - Low Cognitive Load) -->
+  <section class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-12 reveal">
+        <span class="inline-flex items-center gap-2 bg-primary-100 text-primary-700 px-4 py-2 rounded-full text-xs font-bold mb-4">
+          <span class="w-1.5 h-1.5 bg-primary-600 rounded-full"></span>
+          Como funciona
+        </span>
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-navy-900 mb-4">Simples como deve ser</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="reveal bg-gradient-to-br from-primary-50 to-primary-100 border border-primary-200 rounded-xl p-8 hover:shadow-xl hover:border-primary-300 transition-all duration-300 transform hover:-translate-y-1">
+          <div class="w-12 h-12 bg-gradient-to-br from-primary-600 to-primary-700 text-white rounded-lg flex items-center justify-center font-display font-bold text-lg mb-4 shadow-md">1</div>
+          <h3 class="text-xl font-display font-bold text-navy-900 mb-2">Preencha o formulário</h3>
+          <p class="text-navy-600 font-light">Informe seus dados. Leva menos de 2 minutos.</p>
+        </div>
+
+        <div class="reveal bg-gradient-to-br from-primary-50 to-primary-100 border border-primary-200 rounded-xl p-8 hover:shadow-xl hover:border-primary-300 transition-all duration-300 transform hover:-translate-y-1" style="transition-delay: 0.1s">
+          <div class="w-12 h-12 bg-gradient-to-br from-primary-600 to-primary-700 text-white rounded-lg flex items-center justify-center font-display font-bold text-lg mb-4 shadow-md">2</div>
+          <h3 class="text-xl font-display font-bold text-navy-900 mb-2">Receba contato</h3>
+          <p class="text-navy-600 font-light">Nossa equipe entra em contato em até 48h.</p>
+        </div>
+
+        <div class="reveal bg-gradient-to-br from-primary-50 to-primary-100 border border-primary-200 rounded-xl p-8 hover:shadow-xl hover:border-primary-300 transition-all duration-300 transform hover:-translate-y-1" style="transition-delay: 0.2s">
+          <div class="w-12 h-12 bg-gradient-to-br from-primary-600 to-primary-700 text-white rounded-lg flex items-center justify-center font-display font-bold text-lg mb-4 shadow-md">3</div>
+          <h3 class="text-xl font-display font-bold text-navy-900 mb-2">Aproveite a assinatura</h3>
+          <p class="text-navy-600 font-light">Manutenção a cada 60 dias, sem surpresas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING: Simplificado (Conversion Design Review: Pilar 5 - Low Cognitive Load) -->
+  <section class="py-16 md:py-20 bg-navy-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-12 reveal">
+        <span class="inline-flex items-center gap-2 bg-success-100 text-success-700 px-4 py-2 rounded-full text-xs font-bold mb-4">
+          <span class="w-1.5 h-1.5 bg-success-600 rounded-full"></span>
+          Planos
+        </span>
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-navy-900 mb-4">Escolha o plano perfeito</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Basic -->
+        <div class="reveal bg-white rounded-xl border border-navy-200 p-8 hover:shadow-xl hover:border-navy-300 transition-all duration-300">
+          <h3 class="text-xl font-display font-bold text-navy-900 mb-2">Básico</h3>
+          <p class="text-navy-600 text-sm mb-6">Para residências com 1 aparelho</p>
+          <div class="mb-6">
+            <span class="text-4xl font-display font-bold text-navy-900">R$ 49</span>
+            <span class="text-navy-600">/mês</span>
+          </div>
+          <ul class="space-y-3 mb-8 text-sm text-navy-600">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Manutenção a cada 60 dias</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Emergência prioritária</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Sem fidelidade</li>
+          </ul>
+          <button onclick="scrollToForm()" class="w-full border-2 border-navy-900 text-navy-900 font-bold py-2 rounded-lg hover:bg-navy-50 transition-all">Escolher</button>
+        </div>
+
+        <!-- Family (Popular) - Conversion Design Review: Destacar plano mais popular -->
+        <div class="reveal bg-gradient-to-br from-primary-600 to-primary-700 text-white rounded-xl p-8 shadow-2xl transform scale-105 md:scale-100 md:ring-2 md:ring-primary-300 hover:shadow-2xl transition-all duration-300" style="transition-delay: 0.1s">
+          <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-success-500 text-white px-4 py-1 rounded-full text-xs font-bold">Mais Popular</div>
+          <h3 class="text-xl font-display font-bold mb-2">Família</h3>
+          <p class="text-blue-100 text-sm mb-6">Para residências com 2-3 aparelhos</p>
+          <div class="mb-6">
+            <span class="text-4xl font-display font-bold">R$ 99</span>
+            <span class="text-blue-100">/mês</span>
+          </div>
+          <ul class="space-y-3 mb-8 text-sm text-blue-100">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Manutenção a cada 60 dias</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Emergência prioritária</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Suporte 24/7</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Sem fidelidade</li>
+          </ul>
+          <button onclick="scrollToForm()" class="w-full bg-white text-primary-600 font-bold py-2 rounded-lg hover:bg-blue-50 transition-all">Escolher</button>
+        </div>
+
+        <!-- Commercial -->
+        <div class="reveal bg-white rounded-xl border border-navy-200 p-8 hover:shadow-xl hover:border-navy-300 transition-all duration-300" style="transition-delay: 0.2s">
+          <h3 class="text-xl font-display font-bold text-navy-900 mb-2">Comercial</h3>
+          <p class="text-navy-600 text-sm mb-6">Para empresas com 4+ aparelhos</p>
+          <div class="mb-6">
+            <span class="text-4xl font-display font-bold text-navy-900">R$ 199</span>
+            <span class="text-navy-600">/mês</span>
+          </div>
+          <ul class="space-y-3 mb-8 text-sm text-navy-600">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Manutenção mensal</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Emergência prioritária</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Suporte 24/7</li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Relatórios mensais</li>
+          </ul>
+          <button onclick="scrollToForm()" class="w-full border-2 border-navy-900 text-navy-900 font-bold py-2 rounded-lg hover:bg-navy-50 transition-all">Escolher</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ: Reduzido para 4 perguntas críticas (Conversion Design Review: Pilar 5) -->
+  <section class="py-16 md:py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4">
+      <div class="text-center mb-12 reveal">
+        <span class="inline-flex items-center gap-2 bg-primary-100 text-primary-700 px-4 py-2 rounded-full text-xs font-bold mb-4">
+          <span class="w-1.5 h-1.5 bg-primary-600 rounded-full"></span>
+          Dúvidas
+        </span>
+        <h2 class="text-3xl md:text-4xl font-display font-bold text-navy-900">Perguntas Frequentes</h2>
+      </div>
+
+      <div class="space-y-3">
+        <div class="reveal faq-item border border-navy-200 rounded-lg overflow-hidden hover:shadow-lg hover:border-navy-300 transition-all duration-300">
+          <button onclick="toggleFaq(this)" class="w-full text-left p-6 flex justify-between items-center hover:bg-primary-50 transition-colors duration-200">
+            <span class="font-semibold text-navy-900">O que está incluído na manutenção?</span>
+            <svg class="w-5 h-5 text-navy-600 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-navy-600 border-t border-navy-200 pt-4 bg-navy-50 animate-fade-in">
+            Limpeza completa dos filtros, evaporadora e condensadora, revisão de componentes, verificação de gás refrigerante e testes de funcionamento.
+          </div>
+        </div>
+
+        <div class="reveal faq-item border border-navy-200 rounded-lg overflow-hidden hover:shadow-lg hover:border-navy-300 transition-all duration-300" style="transition-delay: 0.1s">
+          <button onclick="toggleFaq(this)" class="w-full text-left p-6 flex justify-between items-center hover:bg-primary-50 transition-colors duration-200">
+            <span class="font-semibold text-navy-900">Há custo adicional se precisar de peças?</span>
+            <svg class="w-5 h-5 text-navy-600 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-navy-600 border-t border-navy-200 pt-4 bg-navy-50 animate-fade-in">
+            Sim, peças são cobradas à parte com desconto exclusivo para assinantes. Você recebe um orçamento transparente antes de qualquer serviço.
+          </div>
+        </div>
+
+        <div class="reveal faq-item border border-navy-200 rounded-lg overflow-hidden hover:shadow-lg hover:border-navy-300 transition-all duration-300" style="transition-delay: 0.2s">
+          <button onclick="toggleFaq(this)" class="w-full text-left p-6 flex justify-between items-center hover:bg-primary-50 transition-colors duration-200">
+            <span class="font-semibold text-navy-900">Posso cancelar a assinatura?</span>
+            <svg class="w-5 h-5 text-navy-600 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-navy-600 border-t border-navy-200 pt-4 bg-navy-50 animate-fade-in">
+            Sim! Sem fidelidade. Você pode cancelar a qualquer momento sem multas ou taxas adicionais.
+          </div>
+        </div>
+
+        <div class="reveal faq-item border border-navy-200 rounded-lg overflow-hidden hover:shadow-lg hover:border-navy-300 transition-all duration-300" style="transition-delay: 0.3s">
+          <button onclick="toggleFaq(this)" class="w-full text-left p-6 flex justify-between items-center hover:bg-primary-50 transition-colors duration-200">
+            <span class="font-semibold text-navy-900">Como funciona o atendimento de emergência?</span>
+            <svg class="w-5 h-5 text-navy-600 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer hidden px-6 pb-6 text-navy-600 border-t border-navy-200 pt-4 bg-navy-50 animate-fade-in">
+            Ligando para (63) 99999-9999, você tem prioridade no atendimento. Nossos técnicos vêm em até 24h em caso de emergência.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND: Reforçado (Conversion Design Review: Pilar 4) -->
+  <section class="bg-gradient-to-br from-navy-900 via-primary-800 to-primary-700 text-white py-16 md:py-24 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-30">
+      <div class="absolute top-10 right-20 w-96 h-96 bg-success-400 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+      <div class="absolute -bottom-10 left-10 w-96 h-96 bg-primary-400 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+    </div>
+    
+    <div class="max-w-4xl mx-auto px-4 text-center relative z-10 reveal">
+      <h2 class="text-4xl md:text-5xl font-display font-bold mb-4 leading-tight">Não deixe seu clima para depois</h2>
+      <p class="text-lg text-blue-100 mb-8 max-w-2xl mx-auto font-light leading-relaxed">Garanta a manutenção preventiva do seu ar-condicionado e economize até 30% em energia. Sem fidelidade, sem surpresas.</p>
+      <button onclick="scrollToForm()" class="bg-success-600 hover:bg-success-700 text-white font-bold px-10 py-4 rounded-lg transition-all duration-200 transform hover:scale-105 hover:shadow-2xl text-lg shadow-lg">
+        Assinar Agora – R$ 49/mês
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-900 text-navy-300 py-12 md:py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+        <div class="reveal">
+          <div class="flex items-center gap-2 font-display font-bold text-lg text-white mb-2">
+            <div class="w-6 h-6 bg-gradient-to-br from-primary-500 to-primary-600 rounded flex items-center justify-center shadow-lg">
+              <svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/></svg>
+            </div>
+            Clima Garantido
+          </div>
+          <p class="text-sm mb-4 font-light">Manutenção preventiva de ar-condicionado por assinatura. Técnicos especializados, atendimento local, preço justo.</p>
+          <div class="inline-flex items-center gap-2 bg-white/12 border border-white/25 text-blue-200 px-3 py-1 rounded-full text-xs font-semibold backdrop-blur-sm hover:bg-white/15 transition-colors">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            Equipe SENAI credenciada
+          </div>
+        </div>
+
+        <div class="reveal" style="transition-delay: 0.1s">
+          <h4 class="font-semibold text-white uppercase text-xs mb-4 tracking-wider">Contato</h4>
+          <ul class="space-y-2 text-sm">
+            <li class="flex items-center gap-2 hover:text-primary-300 transition-colors">
+              <svg class="w-4 h-4 text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12 19.79 19.79 0 011.61 3.41 2 2 0 013.59 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 8.91a16 16 0 006 6l.75-.75a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              (63) 99999-9999
+            </li>
+            <li class="flex items-center gap-2 hover:text-primary-300 transition-colors">
+              <svg class="w-4 h-4 text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              contato@climagarantido.com.br
+            </li>
+          </ul>
+        </div>
+
+        <div class="reveal" style="transition-delay: 0.2s">
+          <h4 class="font-semibold text-white uppercase text-xs mb-4 tracking-wider">Horário</h4>
+          <ul class="space-y-2 text-sm">
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Segunda a Sábado
+            </li>
+            <li class="ml-6 font-light">8h às 18h</li>
+            <li class="flex items-center gap-2 mt-2">
+              <svg class="w-4 h-4 text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Araguaína e região
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-navy-700 pt-8">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            © 2025 Clima Garantido · Todos os direitos reservados
+          </div>
+          <div>Araguaína, Tocantins</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SUCCESS MODAL -->
+  <div id="modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full p-8 text-center transform transition-all">
+      <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-4">
+        <svg class="w-8 h-8 text-success-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h3 class="text-2xl font-display font-bold text-navy-900 mb-2">Solicitação enviada!</h3>
+      <p class="text-navy-600 mb-6">Nossa equipe vai entrar em contato em até 48 horas para agendar sua primeira visita. Bem-vindo ao Clima Garantido!</p>
+      <button onclick="closeModal()" class="w-full bg-primary-600 hover:bg-primary-700 text-white font-bold py-3 rounded-lg transition-all">
+        Ótimo, obrigado!
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // Scroll reveal (UI/UX Pro Max)
+    const revealElements = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealElements.forEach(el => observer.observe(el));
+
+    // Phone mask
+    const telInput = document.getElementById('form-tel');
+    if (telInput) {
+      telInput.addEventListener('input', function(e) {
+        let v = e.target.value.replace(/\D/g, '');
+        if (v.length <= 11) {
+          v = v.replace(/^(\d{2})(\d)/, '($1) $2');
+          v = v.replace(/(\d{5})(\d)/, '$1-$2');
+        }
+        e.target.value = v;
+      });
+    }
+
+    // FAQ toggle com animação suave (UI/UX Pro Max: Interactive Nuances)
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const answer = item.querySelector('.faq-answer');
+      const arrow = btn.querySelector('svg');
+      
+      document.querySelectorAll('.faq-item').forEach(i => {
+        if (i !== item) {
+          i.querySelector('.faq-answer').classList.add('hidden');
+          i.querySelector('svg').style.transform = 'rotate(0deg)';
+        }
+      });
+      
+      answer.classList.toggle('hidden');
+      arrow.style.transform = answer.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(180deg)';
+      arrow.style.transition = 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)';
+    }
+
+    // Form submit com feedback visual (Conversion Design Review: Feedback & Reassurance)
+    function handleSubmit(e) {
+      e.preventDefault();
+      const nome = document.getElementById('form-nome').value.trim();
+      const tel = document.getElementById('form-tel').value.trim();
+      const tipo = document.getElementById('form-tipo').value;
+      const qtd = document.getElementById('form-qtd').value;
+      
+      if (!nome || !tel || !tipo || !qtd) {
+        alert('Por favor, preencha todos os campos obrigatórios.');
+        return;
+      }
+
+      const successMsg = document.getElementById('successMsg');
+      const submitBtn = document.getElementById('submitBtn');
+      const btnText = document.getElementById('btnText');
+      
+      // Feedback visual imediato
+      successMsg.classList.remove('hidden');
+      submitBtn.disabled = true;
+      btnText.textContent = '✓ Lead capturado!';
+      submitBtn.style.opacity = '0.7';
+
+      // Delay para criar expectativa (Conversion Design Review)
+      setTimeout(() => {
+        const msg = `Olá! Quero assinar o Clima Garantido.\n\nNome: ${nome}\nTelefone: ${tel}\nTipo: ${tipo}\nAparelhos: ${qtd}`;
+        const url = `https://wa.me/556399999999?text=${encodeURIComponent(msg)}`;
+        window.open(url, '_blank');
+
+        setTimeout(() => {
+          document.getElementById('modal').classList.remove('hidden');
+        }, 500);
+      }, 1500);
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+      document.getElementById('form-nome').value = '';
+      document.getElementById('form-tel').value = '';
+      document.getElementById('form-tipo').value = '';
+      document.getElementById('form-qtd').value = '';
+
+      const successMsg = document.getElementById('successMsg');
+      const submitBtn = document.getElementById('submitBtn');
+      const btnText = document.getElementById('btnText');
+      successMsg.classList.add('hidden');
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = '1';
+      btnText.textContent = 'QUERO GARANTIR MEU CLIMA';
+    }
+
+    function scrollToForm() {
+      document.getElementById('form-nome').focus();
+      document.querySelector('#hero').scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
